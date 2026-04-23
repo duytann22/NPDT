@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Create Product</title>
+</head>
+<body>
+
+<script type="module">
+
+import { createProduct } from "./services/productService.js";
+
+const testCreateProduct = async () => {
+  try {
+    let data = {
+      name: "New Product",
+      price: 100,
+      category: "Electronics",
+      description: "A brand new product"
+    };
+    let result = await createProduct(data);
+    console.log("createProduct result:", result);
+  } catch (error) {
+    console.error("Error in createProduct:", error);
+  }
+};
+
+testCreateProduct();
+
+</script>
+
+</body>
+</html>
